@@ -1,0 +1,61 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+input{
+    width: 70%;
+    padding: 10px;
+    background-color: #333333;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    outline: none;
+}
+button{
+    width: 25%;
+    padding: 10px;
+    background-color: rgba(71, 71, 225, 0.83);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+    transition: background-color 0.3s;
+}
+button:hover{
+    background-color: rgba(7, 7, 168, 0.621);
+}
+.input-container{
+    margin-top: 20px;
+}
+.container{
+    background-color: rgb(46, 45, 45);
+    padding: 20px;
+    border-radius: 10px;
+    width: 400px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    height: 300px;
+}
+#anime-info{
+    margin-top: 30px;
+}
+.hidden{
+    display: none;
+}
+#error-msg{
+    color: red;
+    margin-top: 20px;
+}
+#anime-name{
+    font-size: 20px;
+    font-weight: normal;
+}
